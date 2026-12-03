@@ -3,7 +3,7 @@
 **Движок интерактивных «магических дневников».**  
 Текущий лор — вселенная Гарри Поттера (дневник Тома Реддла).
 
-**🔗 Прод:** [https://horcrux-diary.vercel.app](https://horcrux-diary.vercel.app/)  
+**🔗 Прод:** [https://ageha-cho.itch.io/horcrux-diary](https://ageha-cho.itch.io/horcrux-diary)  
 **📜 Лицензия:** GPL-3.0
 
 > ⚠️ **Работает только через VPN.**
